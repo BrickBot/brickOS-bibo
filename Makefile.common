@@ -232,10 +232,10 @@ CROSSPFLAGS   = $(CROSSCFLAGS) --extended-syntax --unit-path=$(BRICKOS_ROOT)/lib
 
 #  Defines for internal programs and scripts
 #
-#MERGEMAP = $(LIBEXECPKGDIR)/merge-map$(HOST_EXEC_EXT)
-#FIXDEPS  = $(LIBEXECPKGDIR)/fixdeps$(HOST_EXEC_EXT)
-GENLDS   = $(LIBEXECPKGDIR)/genlds$(HOST_EXEC_EXT)
-WRITELX	 = $(LIBEXECPKGDIR)/writelx$(HOST_EXEC_EXT)
+FIXDEPEND = $(LIBEXECPKGDIR)/fixdepend$(HOST_EXEC_EXT)
+GENLDS    = $(LIBEXECPKGDIR)/genlds$(HOST_EXEC_EXT)
+MERGEMAP  = $(LIBEXECPKGDIR)/merge-map$(HOST_EXEC_EXT)
+WRITELX	  = $(LIBEXECPKGDIR)/writelx$(HOST_EXEC_EXT)
 
 
 #  Linker command files dynamic executables  (variable "$(KERNEL_FILES_BASE)" is without the extension).
