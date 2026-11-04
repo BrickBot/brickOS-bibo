@@ -60,6 +60,7 @@ host.properties
 
 # BrickOS / Bibo RCX Kernel Outputs
 *.coff
+*.rcoff
 *.srec
 *.bin
 *.lds
