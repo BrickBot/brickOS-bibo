@@ -79,6 +79,7 @@ util/lnp-include/
 # BrickOS / Bibo Host Outputs
 util/dll
 util/firmdl
+util/fixdepend
 util/fontdesign
 util/genlds
 util/host/mkimg
